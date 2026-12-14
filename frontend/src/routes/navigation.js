@@ -1,0 +1,52 @@
+export const nav = [
+  ["overview", "Overview", "grid"],
+  ["orders", "Orders", "orders"],
+  ["customers", "Customers", "users"],
+  ["measurements", "Measurements", "measure"],
+  ["staff", "Tailors & Staff", "staff"],
+  ["inventory", "Inventory", "box"],
+  ["payments", "Payments", "wallet"],
+  ["calendar", "Calendar", "calendar"],
+  ["reports", "Reports", "chart"],
+  ["settings", "Settings", "settings"],
+];
+
+export const pageMeta = {
+  orders: ["Order Management", "Track and manage every stitching order from start to delivery."],
+  "order-new": ["Create New Order", "Add customer, garment, measurements and delivery details."],
+  "order-detail": ["Order #ST-2026-0248", "Ivory embroidered sherwani · Ahmed Raza"],
+  customers: ["Customer Management", "Build lasting relationships with every customer."],
+  "customer-new": [
+    "Add New Customer",
+    "Create a customer profile and keep their details in one place.",
+  ],
+  "customer-profile": ["Ahmed Raza", "Customer since March 2024 · CUS-1042"],
+  measurements: ["Measurement Profiles", "Accurate, versioned measurements for every customer."],
+  "measurement-new": ["Add Measurements", "Record a complete measurement profile."],
+  "measurement-profile": ["Ahmed Raza · Sherwani", "Measurement profile MS-2084 · Version 3"],
+  staff: ["Tailors & Staff", "Manage your team, skills and current workload."],
+  "staff-new": ["Add Staff Member", "Create a profile and define their role and availability."],
+  "staff-profile": ["Zain Malik", "Master Tailor · Formal & ceremonial wear"],
+  inventory: ["Inventory Management", "Track fabrics, materials and stock movement."],
+  "inventory-new": ["Add Inventory Item", "Add a new fabric or material to your stock."],
+  "inventory-detail": ["Italian Wool · Charcoal", "Fabric · SKU FAB-0218"],
+  payments: ["Payments & Invoices", "Monitor collections, outstanding balances and transactions."],
+  "payment-new": ["Record Payment", "Apply a payment to a customer order."],
+  invoice: ["Invoice #INV-2026-0248", "Issued February 24, 2026"],
+  calendar: ["Calendar", "Keep fittings, deadlines and deliveries perfectly in sync."],
+  deliveries: ["Delivery Management", "Coordinate pickups, home deliveries and customer handoffs."],
+  reports: ["Reports & Analytics", "Turn business activity into clear, actionable insights."],
+  notifications: ["Notifications", "Stay on top of orders, deliveries, payments and inventory."],
+  settings: ["Business Settings", "Configure Stitch Flow for your studio and team."],
+};
+
+export const publicPages = [
+  "landing",
+  "signup",
+  "login",
+  "forgot",
+  "about",
+  "contact",
+  "not-found",
+  "empty",
+];

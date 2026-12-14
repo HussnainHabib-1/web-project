@@ -1,0 +1,152 @@
+:root {
+  --wine: #702d3b;
+  --wine2: #914b59;
+  --cream: #f8f5f0;
+  --beige: #ede4d8;
+  --gold: #c9a66b;
+  --ink: #292524;
+  --muted: #78716c;
+  --line: #e7e2dc;
+  --green: #2f855a;
+  --amber: #d69e2e;
+  --red: #dc5656;
+  --blue: #4385b5;
+  --serif: "DM Serif Display", serif;
+  --sans: "Inter", sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: #fbfaf8;
+  -webkit-font-smoothing: antialiased;
+}
+img,
+svg {
+  display: block;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+a,
+input,
+select,
+textarea {
+  transition: 0.2s ease;
+}
+button,
+a {
+  cursor: pointer;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #c9a66b55;
+  outline-offset: 2px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+table {
+  border-collapse: collapse;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+}
+.logo-mark {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--wine);
+  display: grid;
+  place-items: center;
+  transform: rotate(45deg);
+  color: var(--wine);
+  flex: none;
+}
+.logo-mark span {
+  font: 15px var(--serif);
+  transform: rotate(-45deg);
+}
+.logo-mark.light {
+  border-color: #dcc8bd;
+  color: white;
+}
+.logo b {
+  display: block;
+  font-size: 14px;
+  letter-spacing: 0.13em;
+}
+.logo small {
+  display: block;
+  font-size: 9px;
+  color: #a8a29e;
+  letter-spacing: 0.1em;
+  margin-top: 2px;
+}
+.text-white {
+  color: white;
+}
+.btn {
+  min-height: 43px;
+  border-radius: 10px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.btn.primary {
+  background: var(--wine);
+  color: white;
+  box-shadow: 0 5px 14px #702d3b22;
+}
+.btn.primary:hover {
+  background: #5e2632;
+  transform: translateY(-1px);
+}
+.btn.secondary {
+  border: 1px solid #d9d4ce;
+  background: white;
+  color: var(--ink);
+}
+.btn.secondary:hover {
+  border-color: var(--wine);
+  color: var(--wine);
+}
+.btn.ghost {
+  color: var(--ink);
+}
+.btn.ghost:hover {
+  background: #f2ede7;
+}
